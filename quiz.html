@@ -1,0 +1,11 @@
+{% extends 'games/base.html' %}
+{% block title %}Quiz{% endblock %}
+{% block content %}
+<h2>Quiz</h2>
+<p>{{ question|default:"ما هي عاصمة مصر؟" }}</p>
+<ul>
+    <li>القاهرة ✅</li>
+    <li>الإسكندرية</li>
+    <li>الجيزة</li>
+</ul>
+{% endblock %}

@@ -1,0 +1,24 @@
+{% extends 'games/base.html' %}
+{% block title %}Tic Tac Toe{% endblock %}
+{% block content %}
+<h2>Tic Tac Toe</h2>
+<p>لعبة تفاعلية صغيرة.</p>
+<table id="board">
+    {% for row in "123" %}
+    <tr>
+        {% for col in "123" %}
+        <td onclick="makeMove(this)"></td>
+        {% endfor %}
+    </tr>
+    {% endfor %}
+</table>
+<script>
+let current = "X";
+function makeMove(cell) {
+    if(cell.innerHTML === "") {
+        cell.innerHTML = current;
+        current = (current === "X") ? "O" : "X";
+    }
+}
+</script>
+{% endblock %}

@@ -1,0 +1,10 @@
+{% extends 'games/base.html' %}
+{% block title %}Home{% endblock %}
+{% block content %}
+<h2>اختر لعبة:</h2>
+<ul>
+    <li><a href="{% url 'tic' %}">لعبة X/O</a></li>
+    <li><a href="{% url 'quiz' %}">لعبة الأسئلة</a></li>
+    <li><a href="{% url 'snake' %}">لعبة الثعبان</a></li>
+</ul>
+{% endblock %}
